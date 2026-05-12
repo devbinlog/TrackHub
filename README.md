@@ -1,12 +1,14 @@
 # TrackHub
 
+--- 
+
 음악 작업물을 위한 협업 저장소
 
 TrackHub는 작곡가, 프로듀서, 세션 연주자, 믹싱 엔지니어 등 음악 제작에 참여하는 협업자들이 하나의 프로젝트 안에서 음악 파일을 안전하게 공유하고, 버전별로 관리하며, 작업 흐름을 기록할 수 있도록 설계된 음악 제작 협업 플랫폼입니다.
 
 단순 파일 업로드 서비스가 아니라, 실제 음악 제작 workflow를 기반으로 설계된 구조 중심 협업 시스템을 목표로 합니다.
 
-<br />
+---
 
 # 프로젝트 개요
 
@@ -32,7 +34,7 @@ TrackHub는 이러한 문제를 해결하기 위해 다음 구조를 중심으�
 - Audio Preview Streaming
 - Activity History Tracking
 
-<br />
+---
 
 # 핵심 기능
 
@@ -47,7 +49,7 @@ Workspace
            └── Versions
 ```
 
-<br />
+---
 
 ## 2. 음악 파일 Version 관리
 
@@ -65,7 +67,7 @@ v4 Mix Revised
 v5 Mastered
 ```
 
-<br />
+---
 
 ## 3. Secure Collaboration
 
@@ -79,7 +81,7 @@ TrackHub는 음악 저작권 보호를 중요하게 생각합니다.
 
 등을 기반으로 승인된 사용자만 접근 가능한 구조를 제공합니다.
 
-<br />
+---
 
 ## 4. Audio Preview 및 Waveform
 
@@ -92,7 +94,7 @@ TrackHub는 음악 저작권 보호를 중요하게 생각합니다.
 
 등을 지원합니다.
 
-<br />
+---
 
 ## 5. Timestamp 기반 피드백
 
@@ -105,7 +107,7 @@ TrackHub는 음악 저작권 보호를 중요하게 생각합니다.
 02:10  킥 low-end가 과합니다.
 ```
 
-<br />
+---
 
 ## 6. Activity History
 
@@ -120,7 +122,7 @@ TrackHub는 음악 저작권 보호를 중요하게 생각합니다.
 
 등의 흐름을 Activity Log로 추적할 수 있습니다.
 
-<br />
+---
 
 # 기술 스택
 
@@ -146,7 +148,7 @@ TrackHub는 음악 저작권 보호를 중요하게 생각합니다.
 - GitHub
 - Vercel
 
-<br />
+---
 
 # 시스템 아키텍처
 
@@ -164,7 +166,7 @@ Supabase Storage
 Supabase Realtime
 ```
 
-<br />
+---
 
 # 핵심 데이터 구조
 
@@ -180,7 +182,7 @@ Supabase Realtime
 - `invitations`
 - `activity_logs`
 
-<br />
+---
 
 # Storage 구조
 
@@ -190,7 +192,7 @@ Supabase Realtime
 
 모든 업로드는 새로운 Version으로 저장되며, 기존 파일은 절대 overwrite 하지 않습니다.
 
-<br />
+---
 
 # 권한 구조
 
@@ -201,7 +203,7 @@ Supabase Realtime
 | Editor | 업로드 및 댓글 작성 |
 | Viewer | 재생 및 다운로드 |
 
-<br />
+---
 
 # 주요 페이지 구조
 
@@ -224,7 +226,7 @@ Supabase Realtime
 /about
 ```
 
-<br />
+---
 
 # 개발 철학
 
@@ -250,7 +252,7 @@ TrackHub는 단순 CRUD 기반 프로젝트가 아닙니다.
 - Waveform Analysis
 - Real-time Collaboration
 
-<br />
+---
 
 # 프로젝트 목표
 
@@ -260,7 +262,7 @@ TrackHub의 목표는 단순 파일 저장 플랫폼이 아니라:
 
 을 만드는 것입니다.
 
-<br />
+---
 
 # 향후 확장 계획
 
@@ -282,7 +284,7 @@ GitHub Desktop과 유사한 음악 작업 동기화 시스템 구축 예정
 - Similar Version Comparison
 - Stem Classification
 
-<br />
+---
 
 # 로컬 개발 환경
 
@@ -301,7 +303,7 @@ supabase db push
 npm run dev -- --port 3001
 ```
 
-<br />
+---
 
 # 프로젝트 상태
 
@@ -327,7 +329,7 @@ npm run dev -- --port 3001
 - [ ] Supabase 프로젝트 생성 및 배포
 - [ ] Vercel 연결
 
-<br />
+---
 
 # 문서 구조
 
@@ -342,13 +344,13 @@ docs/
 └── design-references/
 ```
 
-<br />
+---
 
 # 라이선스
 
 Private Project
 
-<br />
+---
 
 # 비전
 
