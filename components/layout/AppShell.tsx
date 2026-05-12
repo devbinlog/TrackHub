@@ -1,9 +1,12 @@
 'use client'
 
 import { useState, type ReactNode } from 'react'
-import { Menu, Music2 } from 'lucide-react'
+import { Menu, Music2, FlaskConical } from 'lucide-react'
+import Link from 'next/link'
 import { Sidebar } from './Sidebar'
 import type { UserProfile, WorkspaceWithRole } from '@/types'
+
+const IS_PREVIEW = process.env.NEXT_PUBLIC_SUPABASE_URL?.includes('placeholder') ?? false
 
 interface AppShellProps {
   user: UserProfile | null
@@ -61,6 +64,29 @@ export function AppShell({ user, workspaces, children }: AppShellProps) {
             TrackHub
           </span>
         </header>
+
+        {/* Demo mode banner */}
+        {IS_PREVIEW && (
+          <div
+            className="shrink-0 flex items-center justify-between gap-3 px-4 py-2 text-xs"
+            style={{
+              background: 'rgba(124, 106, 247, 0.10)',
+              borderBottom: '1px solid rgba(124, 106, 247, 0.20)',
+            }}
+          >
+            <div className="flex items-center gap-2" style={{ color: 'var(--th-brand-hover)' }}>
+              <FlaskConical className="w-3.5 h-3.5 shrink-0" />
+              <span>데모 모드 — 목업 데이터로 실행 중입니다. 실제 데이터를 사용하려면 계정을 만들어주세요.</span>
+            </div>
+            <Link
+              href="/signup"
+              className="shrink-0 font-medium hover:opacity-80 transition-opacity"
+              style={{ color: 'var(--th-brand)' }}
+            >
+              Sign up →
+            </Link>
+          </div>
+        )}
 
         <main className="flex-1 overflow-y-auto" style={{ background: 'var(--th-bg-deep)' }}>
           {children}

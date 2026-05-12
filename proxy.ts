@@ -4,6 +4,10 @@ import { NextResponse, type NextRequest } from 'next/server'
 export async function proxy(request: NextRequest) {
   let response = NextResponse.next({ request })
 
+  // Skip Supabase calls in preview mode (no real project connected)
+  const isPreview = process.env.NEXT_PUBLIC_SUPABASE_URL?.includes('placeholder') ?? false
+  if (isPreview) return response
+
   const supabase = createServerClient(
     process.env.NEXT_PUBLIC_SUPABASE_URL!,
     process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,

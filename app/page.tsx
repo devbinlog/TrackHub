@@ -47,17 +47,17 @@ export default function LandingPage() {
             — built for the modern production workflow.
           </p>
 
-          <div className="flex items-center justify-center gap-4">
+          <div className="flex flex-wrap items-center justify-center gap-3">
             <Link
-              href="/signup"
+              href="/dashboard"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-medium text-sm transition-all hover:opacity-90"
               style={{ background: 'var(--th-brand)', color: '#fff' }}
             >
-              Start free
+              Try Demo
               <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
-              href="/login"
+              href="/signup"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-medium text-sm transition-all border"
               style={{
                 borderColor: 'var(--th-border-default)',
@@ -65,7 +65,7 @@ export default function LandingPage() {
                 background: 'rgba(255,255,255,0.02)',
               }}
             >
-              Sign in
+              Sign up free
             </Link>
           </div>
         </section>
@@ -130,14 +130,27 @@ export default function LandingPage() {
               Join producers, engineers, and musicians building the future of
               music collaboration.
             </p>
-            <Link
-              href="/signup"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-medium text-sm"
-              style={{ background: 'var(--th-brand)', color: '#fff' }}
-            >
-              Create your workspace
-              <ArrowRight className="w-4 h-4" />
-            </Link>
+            <div className="flex flex-wrap items-center justify-center gap-3">
+              <Link
+                href="/dashboard"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-medium text-sm"
+                style={{ background: 'var(--th-brand)', color: '#fff' }}
+              >
+                Try Demo
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+              <Link
+                href="/signup"
+                className="inline-flex items-center gap-2 px-6 py-3 rounded-lg font-medium text-sm border"
+                style={{
+                  borderColor: 'var(--th-border-default)',
+                  color: 'var(--th-text-secondary)',
+                  background: 'rgba(255,255,255,0.02)',
+                }}
+              >
+                Create account
+              </Link>
+            </div>
           </div>
         </section>
       </main>

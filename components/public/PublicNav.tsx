@@ -43,20 +43,31 @@ export function PublicNav() {
             ))}
           </nav>
         </div>
-        <div className="flex items-center gap-3 sm:gap-6">
+        <div className="flex items-center gap-3 sm:gap-4">
           <Link
             href="/login"
-            className="text-sm transition-colors hover:opacity-80"
+            className="hidden sm:block text-sm transition-colors hover:opacity-80"
             style={{ color: 'var(--th-text-secondary)' }}
           >
             Sign in
+          </Link>
+          <Link
+            href="/dashboard"
+            className="text-sm px-4 py-1.5 rounded-md font-medium transition-all border"
+            style={{
+              borderColor: 'var(--th-border-default)',
+              color: 'var(--th-text-secondary)',
+              background: 'transparent',
+            }}
+          >
+            Try Demo
           </Link>
           <Link
             href="/signup"
             className="text-sm px-4 py-1.5 rounded-md font-medium transition-all"
             style={{ background: 'var(--th-brand)', color: '#fff' }}
           >
-            Get started
+            Sign up
           </Link>
         </div>
       </div>
